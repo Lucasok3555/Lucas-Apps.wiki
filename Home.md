@@ -1,1 +1,1 @@
-Bem-vindo ao wiki da RedeLL!
+Bem-vindo ao wiki da Rede LL!
