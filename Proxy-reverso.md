@@ -6,4 +6,4 @@ Parei você pode criar o Proxy reverso
 Aplicativo para Windows 
 Freeproxy
 Vai criar um proxy http
-Você pode enviar o traco do proxy qual é o endereço IP: 0.0.0.0:1100 
+Você pode enviar o traco do proxy qual é o endereço IP: 147.185.221.23:58805
